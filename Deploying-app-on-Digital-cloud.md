@@ -23,3 +23,5 @@ Make sure your app is running on port 80 or env.port.
 1. Then install all of your packages and dependencies by running `npm install`
 1. You should then be able to `npm start` to start the app on port 3000. You can now use the app.
 1. You now want to make the app run as a service in order to be able to use the terminal to do other stuff. To do so stop the app and the `npm install pm2 -g`. You can now use `pm2 start server.js` to start the app and `pm2 stop app.js` to shut the app down.
+1. Now since you want to run the app on default port (:80). To do that run `sudo apt-get install`
+1. Now stop the app and run `sudo setcap cap_net_bind_service=+ep `readlink -f \`which node\```
