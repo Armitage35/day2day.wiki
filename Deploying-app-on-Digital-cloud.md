@@ -15,4 +15,6 @@ Simply because I was not able to use SSH login I had to go trough the use of Put
 1. Save the config and run
 1. Agree to the error message that will pop up. You're now in the server
 1. You now need to install nodejs. To do so use `curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -` to install node and `sudo apt-get install -y nodejs` to install the latest stable version
-1. 
+1. Now install MongoDB. To do so `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 2930ADAE8CAF5059EE73BB4B58712A2291FA4AD5` then `echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu xenial/mongodb-org/3.6 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.6.list`, then update mongo to last stable version `sudo apt-get update` and finally `sudo apt-get install -y mongodb-org`. Mongo is now up!
+1. Now you need to clone Git repo into the server. To do so git clone `https://github.com/Armitage35/day2day.git`. You then need to access the day2day folder by using cd day2day
+1. Then install all of your packages by running `npm install`
