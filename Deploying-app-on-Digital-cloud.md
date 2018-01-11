@@ -11,6 +11,7 @@ Simply because I was not able to use SSH login I had to go trough the use of Put
 
 ## Misc
 Make sure your app is running on port 80 or env.port.
+Mongo will be installed in home directory whereas the app will be in a day2day dir
 
 ## Deploying
 1. Create SSH keys with Putty Gen
