@@ -1,1 +1,1 @@
-Welcome to the todoapp wiki!
+Welcome to the Day2Day wiki!
