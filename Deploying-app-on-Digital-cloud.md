@@ -36,9 +36,10 @@ Mongo will be installed in home directory whereas the app will be in a day2day d
 
 ## Restarting app
 **Remember**
-* Mongo is install in the main directory, not in Day2Day folder. To start mongo just use `./mongod` in the home directory
-* You want to be using PM2 to launch the app so that you can still access the terminal to do stuff, so use `pm2 start server.js`
-* * To stop Day2Day, use `pm2 stop server.js` in day2day directory
+* Mongo is install in the main directory, not in Day2Day folder. To start mongo just use `sudo service mongod start` in the home directory
+* You want to be using PM2 to launch the app so that you can still access the terminal to do stuff, so use `pm2 start server.js` in the day2day directory
+* To stop Day2Day, use `pm2 stop server.js` in day2day directory
+* To restart the servers, use `sudo shutdown -r now`
 
 ---
 YouTube help
