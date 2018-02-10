@@ -30,6 +30,7 @@ Mongo will be installed in home directory whereas the app will be in a day2day d
 1. Now you need to clone Git repo into the server. To do so `git clone https://github.com/Armitage35/day2day.git`. You then need to access the day2day folder by using `cd day2day`
 1. Then install all of your packages and dependencies by running `npm install`
 1. You should then be able to `npm start` to start the app on port 3000. You can now use the app on port `:3000`.
+2. Now you need to install bower for all of its front-end libraries. To do that `npm install bower -g`. Then you should be able to `bower install` to install every package you may need to use
 1. You now want to make the app run as a service in order to be able to use the terminal to do other stuff. To do so stop the app and the `npm install pm2 -g`. You can now use `pm2 start server.js` to start the app and `pm2 stop server.js` to shut the app down.
 1. Now since you want to run the app on default port `:80` and not have to mention the port you want to be using. To do that run `sudo apt-get install lib2cap-bin`
 1. Now stop the app and run ```sudo setcap cap_net_bind_service=+ep `readlink -f \`which node\``` to enable the app to run without having to use the port you used
